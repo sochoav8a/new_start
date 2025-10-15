@@ -1,0 +1,137 @@
+version: 2
+
+models:
+  # Dimensions
+  - name: dim_terceros
+    description: "Current snapshot of third parties (customers, suppliers, employees)."
+    columns:
+      - name: third_party_id
+        tests:
+          - not_null
+          - unique
+      - name: third_party_name
+        tests:
+          - not_null
+
+  - name: dim_items
+    description: "Product catalog with commercial attributes and inventory units."
+    columns:
+      - name: item_id
+        tests:
+          - not_null
+          - unique
+      - name: reference
+        tests:
+          - not_null
+
+  - name: dim_clientes
+    description: "Customer dimension (subset of terceros with is_customer=1)."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_proveedores
+    description: "Supplier dimension (subset of terceros with is_supplier=1)."
+    columns:
+      - name: supplier_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_empleados
+    description: "Employee dimension with personal and employment information."
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_bodegas
+    description: "Warehouse dimension with inventory control settings."
+    columns:
+      - name: warehouse_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_centros_costo
+    description: "Cost center dimension with hierarchy."
+    columns:
+      - name: cost_center_id
+        tests:
+          - not_null
+          - unique
+
+  # Facts
+  - name: fact_cxc
+    description: "Accounts receivable fact table with balances by document and third party."
+    columns:
+      - name: row_id
+        tests:
+          - not_null
+          - unique
+      - name: third_party_id
+        tests:
+          - not_null
+      - name: balance
+        description: "Credit minus debit amount for the document."
+
+  - name: fact_cxp
+    description: "Accounts payable fact table with balances by document and supplier."
+    columns:
+      - name: row_id
+        tests:
+          - not_null
+          - unique
+
+  - name: fact_ventas
+    description: "Sales transactions from invoices and orders with calculated metrics."
+    columns:
+      - name: company_id
+        description: "Company identifier (may be null for some source records)"
+      - name: document_number
+        description: "Document number (may be null for some source records)"
+
+  - name: fact_compras
+    description: "Purchase orders and receipts with item and supplier details."
+    columns:
+      - name: company_id
+        tests:
+          - not_null
+
+  - name: fact_inventarios
+    description: "Inventory levels by item, warehouse, and lot with calculated availability."
+    columns:
+      - name: company_id
+        tests:
+          - not_null
+      - name: item_id
+        tests:
+          - not_null
+
+  - name: fact_movtos_contables
+    description: "Accounting movements with debit/credit entries and account details."
+    columns:
+      - name: row_id
+        description: "Row identifier (may be null for some source records)"
+        tests:
+          - unique
+
+  - name: fact_nomina
+    description: "Combined payroll data from salaries and documents."
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+
+  - name: fact_nomina_no_laborado
+    description: "Non-working time reported in payroll, at employee and concept level."
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: concept_id
+        tests:
+          - not_null

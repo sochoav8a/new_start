@@ -1,0 +1,2114 @@
+{
+	"info": {
+		"_postman_id": "c695a028-fb56-44e3-bd9c-bb104afc284b",
+		"name": "ConsultasEstandarTecnotienda",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45852927"
+	},
+	"item": [
+		{
+			"name": "Estandar",
+			"item": [
+				{
+					"name": "companias",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Companias&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Companias"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bodegas",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Bodegas&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Bodegas"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "compras_servicios",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Compras_Servicios&paginacion=numPag=1|tamPag=100\n",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Compras_Servicios"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100\n"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "lista_precio",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{prod_siesa}}v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ListasDePrecios&paginacion=numPag=1|tamPag=100",
+							"host": [
+								"{{prod_siesa}}v3"
+							],
+							"path": [
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ListasDePrecios"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "conceptos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Conceptos&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Conceptos"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "compras_ordenes",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Compras_Ordenes&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Compras_Ordenes"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CxC_general",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_CxC_General&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_CxC_General"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CxP_general",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_CxP_General&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_CxP_General"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CxC_recibos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_TiempoNoLaboradoNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_TiempoNoLaboradoNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "egresos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Egresos&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Egresos"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "instalaciones",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_criterios",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ItemsCriterios&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ItemsCriterios"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_extensiones",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ItemsExtensiones&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ItemsExtensiones"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "terceros",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_Terceros&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "inventarios_inv_fecha",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Inventarios_InvFecha&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Inventarios_InvFecha"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_precio",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ItemsPrecios&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ItemsPrecios"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "lista_precio",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ListasDePrecios&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ListasDePrecios"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "mayores",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "motivos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "movtos_contables_general",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "proveedores",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "servicios",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "terceros",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Terceros&paginacion=numPag=1|tamPag=100&parametros=f200_id_cia in (1,2) and f200_id = ''9898989899''",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Terceros"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								},
+								{
+									"key": "parametros",
+									"value": "f200_id_cia in (1,2) and f200_id = ''9898989899''"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "unidades_negocio",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_UnidadesNegocio&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_UnidadesNegocio"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_unidades_medida",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ItemsUnidadesMedida&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ItemsUnidadesMedida"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ventas_servicios",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_UnidadesNegocio&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_UnidadesNegocio"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "tiempo_no_laborado",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_TiempoNoLaboradoNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_TiempoNoLaboradoNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ventas_notas",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Ventas_Notas&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Ventas_Notas"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ventas_pedidos",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Ventas_Pedidos&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Ventas_Pedidos"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ventas_facturas_desde_pedido",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Ventas_Facturas_DesdePedido&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Ventas_Facturas_DesdePedido"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "centros_operaciones",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_CentrosOperacion&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_CentrosOperacion"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "centros_costos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_CentrosCosto&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_CentrosCosto"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "clientes",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Clientes&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Clientes"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "conceptos_nomina",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ConceptosNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ConceptosNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "empleados_nomina",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_EmpleadosNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_EmpleadosNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_v2",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_Items&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_Items"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "auxiliares",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_Auxiliares&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_Auxiliares"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reg_novedades_nomina",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_RegNovedadesNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_RegNovedadesNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "factura_directa",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_Factura_Directa&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_Factura_Directa"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "documentos_nomina",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_TiempoNoLaboradoNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_TiempoNoLaboradoNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "salarios_nomina",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_TiempoNoLaboradoNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_TiempoNoLaboradoNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "items_referencias",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v3/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v2_ItemsReferencias&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v3",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v2_ItemsReferencias"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "centros_operaciones",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "ConniKey",
+								"value": "{{ConniKey}}",
+								"type": "text"
+							},
+							{
+								"key": "ConniToken",
+								"value": "{{ConniToken}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://servicios.siesacloud.com/api/siesa/v4/ejecutarconsultaestandar?idCompania=7455&descripcion=API_v4_TiempoNoLaboradoNomina&paginacion=numPag=1|tamPag=100",
+							"protocol": "https",
+							"host": [
+								"servicios",
+								"siesacloud",
+								"com"
+							],
+							"path": [
+								"api",
+								"siesa",
+								"v4",
+								"ejecutarconsultaestandar"
+							],
+							"query": [
+								{
+									"key": "idCompania",
+									"value": "7455"
+								},
+								{
+									"key": "descripcion",
+									"value": "API_v4_TiempoNoLaboradoNomina"
+								},
+								{
+									"key": "paginacion",
+									"value": "numPag=1|tamPag=100"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
