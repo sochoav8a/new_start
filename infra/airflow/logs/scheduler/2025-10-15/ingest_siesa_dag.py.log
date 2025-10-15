@@ -1384,3 +1384,136 @@
 [2025-10-15T04:23:48.752+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:23:48.752+0000] {dag.py:2941} INFO - Sync 1 DAGs
 [2025-10-15T04:23:48.767+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:23:48.767+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
 [2025-10-15T04:23:48.787+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.075 seconds
+[2025-10-15T04:24:18.925+0000] {processor.py:157} INFO - Started process (PID=1215) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:18.925+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:24:18.926+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:18.926+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:18.942+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:18.959+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:18.959+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:24:18.974+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:18.974+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:24:18.987+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.065 seconds
+[2025-10-15T04:24:49.201+0000] {processor.py:157} INFO - Started process (PID=1225) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:49.203+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:24:49.203+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:49.203+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:49.213+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:24:49.229+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:49.229+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:24:49.244+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:24:49.243+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:24:49.263+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.064 seconds
+[2025-10-15T04:25:19.484+0000] {processor.py:157} INFO - Started process (PID=1235) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:19.485+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:25:19.485+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:19.485+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:19.501+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:19.521+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:19.521+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:25:19.536+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:19.535+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:25:19.553+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.072 seconds
+[2025-10-15T04:25:49.755+0000] {processor.py:157} INFO - Started process (PID=1245) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:49.758+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:25:49.758+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:49.758+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:49.771+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:25:49.792+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:49.792+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:25:49.807+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:25:49.807+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:25:49.822+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.070 seconds
+[2025-10-15T04:26:20.046+0000] {processor.py:157} INFO - Started process (PID=1255) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:20.047+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:26:20.047+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:20.047+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:20.058+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:20.076+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:20.076+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:26:20.092+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:20.092+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:26:20.111+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.068 seconds
+[2025-10-15T04:26:50.352+0000] {processor.py:157} INFO - Started process (PID=1265) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:50.354+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:26:50.355+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:50.354+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:50.365+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:26:50.381+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:50.381+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:26:50.395+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:26:50.395+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:26:50.413+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.064 seconds
+[2025-10-15T04:27:20.613+0000] {processor.py:157} INFO - Started process (PID=1275) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:20.613+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:27:20.614+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:20.613+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:20.626+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:20.644+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:20.644+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:27:20.662+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:20.662+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:27:20.681+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.072 seconds
+[2025-10-15T04:27:50.842+0000] {processor.py:157} INFO - Started process (PID=1285) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:50.844+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:27:50.845+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:50.845+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:50.856+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:27:50.877+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:50.877+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:27:50.895+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:27:50.895+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:27:50.918+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.079 seconds
+[2025-10-15T04:28:21.095+0000] {processor.py:157} INFO - Started process (PID=1295) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:21.096+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:28:21.097+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:21.097+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:21.114+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:21.139+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:21.139+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:28:21.158+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:21.157+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:28:21.178+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.087 seconds
+[2025-10-15T04:28:51.359+0000] {processor.py:157} INFO - Started process (PID=1305) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:51.362+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:28:51.362+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:51.362+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:51.374+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:28:51.397+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:51.397+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:28:51.412+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:28:51.412+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:28:51.431+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.073 seconds
+[2025-10-15T04:29:21.586+0000] {processor.py:157} INFO - Started process (PID=1315) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:21.587+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:29:21.589+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:21.588+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:21.608+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:21.646+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:21.645+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:29:21.668+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:21.668+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:29:21.687+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.107 seconds
+[2025-10-15T04:29:51.857+0000] {processor.py:157} INFO - Started process (PID=1325) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:51.859+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:29:51.860+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:51.860+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:51.875+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:29:51.895+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:51.895+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:29:51.909+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:29:51.909+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:29:51.919+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.065 seconds
+[2025-10-15T04:30:22.070+0000] {processor.py:157} INFO - Started process (PID=1335) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:22.070+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:30:22.071+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:22.071+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:22.083+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:22.102+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:22.102+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:30:22.117+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:22.117+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:30:22.134+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.066 seconds
+[2025-10-15T04:30:52.357+0000] {processor.py:157} INFO - Started process (PID=1345) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:52.359+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:30:52.360+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:52.359+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:52.377+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:30:52.397+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:52.397+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:30:52.411+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:30:52.411+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:30:52.427+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.072 seconds
+[2025-10-15T04:31:22.629+0000] {processor.py:157} INFO - Started process (PID=1355) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:22.629+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:31:22.630+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:22.630+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:22.646+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:22.663+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:22.663+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:31:22.677+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:22.677+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:31:22.697+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.071 seconds
+[2025-10-15T04:31:52.915+0000] {processor.py:157} INFO - Started process (PID=1365) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:52.918+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:31:52.918+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:52.918+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:52.934+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:31:52.953+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:52.952+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:31:52.967+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:31:52.966+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:31:52.981+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.069 seconds
+[2025-10-15T04:32:23.178+0000] {processor.py:157} INFO - Started process (PID=1375) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:23.178+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:32:23.179+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:23.179+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:23.198+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:23.222+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:23.222+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:32:23.238+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:23.238+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:32:23.257+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.083 seconds
+[2025-10-15T04:32:53.447+0000] {processor.py:157} INFO - Started process (PID=1385) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:53.449+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:32:53.450+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:53.449+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:53.460+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:32:53.480+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:53.479+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:32:53.494+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:32:53.494+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:32:53.509+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.065 seconds
+[2025-10-15T04:33:23.716+0000] {processor.py:157} INFO - Started process (PID=1395) to work on /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:33:23.717+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/ingest_siesa_dag.py for tasks to queue
+[2025-10-15T04:33:23.717+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:33:23.717+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:33:23.727+0000] {processor.py:839} INFO - DAG(s) dict_keys(['ingest_siesa']) retrieved from /opt/airflow/dags/ingest_siesa_dag.py
+[2025-10-15T04:33:23.747+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:33:23.747+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-10-15T04:33:23.763+0000] {logging_mixin.py:154} INFO - [2025-10-15T04:33:23.762+0000] {dag.py:3722} INFO - Setting next_dagrun for ingest_siesa to 2025-10-14T18:00:00+00:00, run_after=2025-10-15T06:00:00+00:00
+[2025-10-15T04:33:23.779+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/ingest_siesa_dag.py took 0.065 seconds
