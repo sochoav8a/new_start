@@ -1,0 +1,391 @@
+[2025-10-14T20:36:12.095+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ingest_siesa.load_staging manual__2025-10-14T19:55:43.398417+00:00 [queued]>
+[2025-10-14T20:36:12.103+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ingest_siesa.load_staging manual__2025-10-14T19:55:43.398417+00:00 [queued]>
+[2025-10-14T20:36:12.103+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-10-14T20:36:12.114+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): load_staging> on 2025-10-14 19:55:43.398417+00:00
+[2025-10-14T20:36:12.119+0000] {standard_task_runner.py:57} INFO - Started process 1491 to run task
+[2025-10-14T20:36:12.121+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'ingest_siesa', 'load_staging', 'manual__2025-10-14T19:55:43.398417+00:00', '--job-id', '96', '--raw', '--subdir', 'DAGS_FOLDER/ingest_siesa_dag.py', '--cfg-path', '/tmp/tmp71s9nwit']
+[2025-10-14T20:36:12.123+0000] {standard_task_runner.py:85} INFO - Job 96: Subtask load_staging
+[2025-10-14T20:36:12.177+0000] {task_command.py:416} INFO - Running <TaskInstance: ingest_siesa.load_staging manual__2025-10-14T19:55:43.398417+00:00 [running]> on host 75254deab362
+[2025-10-14T20:36:12.275+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='ingest_siesa' AIRFLOW_CTX_TASK_ID='load_staging' AIRFLOW_CTX_EXECUTION_DATE='2025-10-14T19:55:43.398417+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-14T19:55:43.398417+00:00'
+[2025-10-14T20:36:13.585+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.591+0000] {sql.py:418} INFO - Running statement: CREATE SCHEMA IF NOT EXISTS stg, parameters: None
+[2025-10-14T20:36:13.608+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.615+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_companias (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:13.629+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.636+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_companias WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:13.647+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:13.666+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.680+0000] {sql.py:515} INFO - Done loading. Loaded a total of 2 rows into stg.raw_companias
+[2025-10-14T20:36:13.680+0000] {ingest_siesa_dag.py:77} INFO - Loaded 2 rows into stg.raw_companias
+[2025-10-14T20:36:13.694+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.699+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_bodegas (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:13.711+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.717+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_bodegas WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:13.720+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:13.732+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.751+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_bodegas
+[2025-10-14T20:36:13.751+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_bodegas
+[2025-10-14T20:36:13.768+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.778+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_compras_servicios (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:13.796+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.802+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_compras_servicios WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:13.809+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:13.821+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.848+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_compras_servicios
+[2025-10-14T20:36:13.848+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_compras_servicios
+[2025-10-14T20:36:13.858+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.864+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_lista_precio (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:13.875+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.880+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_lista_precio WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:13.882+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:13.892+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.901+0000] {sql.py:515} INFO - Done loading. Loaded a total of 14 rows into stg.raw_lista_precio
+[2025-10-14T20:36:13.902+0000] {ingest_siesa_dag.py:77} INFO - Loaded 14 rows into stg.raw_lista_precio
+[2025-10-14T20:36:13.911+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.916+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_conceptos (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:13.926+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.932+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_conceptos WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:13.935+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:13.945+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.958+0000] {sql.py:515} INFO - Done loading. Loaded a total of 38 rows into stg.raw_conceptos
+[2025-10-14T20:36:13.958+0000] {ingest_siesa_dag.py:77} INFO - Loaded 38 rows into stg.raw_conceptos
+[2025-10-14T20:36:13.977+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:13.986+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_compras_ordenes (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:14.002+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:14.010+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_compras_ordenes WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:14.017+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:14.032+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:14.061+0000] {sql.py:515} INFO - Done loading. Loaded a total of 78 rows into stg.raw_compras_ordenes
+[2025-10-14T20:36:14.062+0000] {ingest_siesa_dag.py:77} INFO - Loaded 78 rows into stg.raw_compras_ordenes
+[2025-10-14T20:36:14.070+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:14.075+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_cxc_general (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:14.085+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:14.090+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_cxc_general WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:14.188+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:14.710+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:14.787+0000] {sql.py:512} INFO - Loaded 1000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:14.830+0000] {sql.py:512} INFO - Loaded 2000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:14.888+0000] {sql.py:512} INFO - Loaded 3000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:14.940+0000] {sql.py:512} INFO - Loaded 4000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:14.990+0000] {sql.py:512} INFO - Loaded 5000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.038+0000] {sql.py:512} INFO - Loaded 6000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.078+0000] {sql.py:512} INFO - Loaded 7000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.116+0000] {sql.py:512} INFO - Loaded 8000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.150+0000] {sql.py:512} INFO - Loaded 9000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.197+0000] {sql.py:512} INFO - Loaded 10000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.248+0000] {sql.py:512} INFO - Loaded 11000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.326+0000] {sql.py:512} INFO - Loaded 12000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.395+0000] {sql.py:512} INFO - Loaded 13000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.465+0000] {sql.py:512} INFO - Loaded 14000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.532+0000] {sql.py:512} INFO - Loaded 15000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.579+0000] {sql.py:512} INFO - Loaded 16000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.631+0000] {sql.py:512} INFO - Loaded 17000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.671+0000] {sql.py:512} INFO - Loaded 18000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.734+0000] {sql.py:512} INFO - Loaded 19000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.774+0000] {sql.py:512} INFO - Loaded 20000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.813+0000] {sql.py:512} INFO - Loaded 21000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.851+0000] {sql.py:512} INFO - Loaded 22000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.889+0000] {sql.py:512} INFO - Loaded 23000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.926+0000] {sql.py:512} INFO - Loaded 24000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:15.966+0000] {sql.py:512} INFO - Loaded 25000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.019+0000] {sql.py:512} INFO - Loaded 26000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.062+0000] {sql.py:512} INFO - Loaded 27000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.106+0000] {sql.py:512} INFO - Loaded 28000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.198+0000] {sql.py:512} INFO - Loaded 29000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.284+0000] {sql.py:512} INFO - Loaded 30000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.341+0000] {sql.py:512} INFO - Loaded 31000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.389+0000] {sql.py:512} INFO - Loaded 32000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.428+0000] {sql.py:512} INFO - Loaded 33000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.468+0000] {sql.py:512} INFO - Loaded 34000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.503+0000] {sql.py:512} INFO - Loaded 35000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.538+0000] {sql.py:512} INFO - Loaded 36000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.572+0000] {sql.py:512} INFO - Loaded 37000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.607+0000] {sql.py:512} INFO - Loaded 38000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.650+0000] {sql.py:512} INFO - Loaded 39000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.706+0000] {sql.py:512} INFO - Loaded 40000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.746+0000] {sql.py:512} INFO - Loaded 41000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.797+0000] {sql.py:512} INFO - Loaded 42000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.840+0000] {sql.py:512} INFO - Loaded 43000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.883+0000] {sql.py:512} INFO - Loaded 44000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.921+0000] {sql.py:512} INFO - Loaded 45000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:16.981+0000] {sql.py:512} INFO - Loaded 46000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.040+0000] {sql.py:512} INFO - Loaded 47000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.084+0000] {sql.py:512} INFO - Loaded 48000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.124+0000] {sql.py:512} INFO - Loaded 49000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.190+0000] {sql.py:512} INFO - Loaded 50000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.230+0000] {sql.py:512} INFO - Loaded 51000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.270+0000] {sql.py:512} INFO - Loaded 52000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.308+0000] {sql.py:512} INFO - Loaded 53000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.344+0000] {sql.py:512} INFO - Loaded 54000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.381+0000] {sql.py:512} INFO - Loaded 55000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.416+0000] {sql.py:512} INFO - Loaded 56000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.458+0000] {sql.py:512} INFO - Loaded 57000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.502+0000] {sql.py:512} INFO - Loaded 58000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.538+0000] {sql.py:512} INFO - Loaded 59000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.575+0000] {sql.py:512} INFO - Loaded 60000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.610+0000] {sql.py:512} INFO - Loaded 61000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.650+0000] {sql.py:512} INFO - Loaded 62000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.686+0000] {sql.py:512} INFO - Loaded 63000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.723+0000] {sql.py:512} INFO - Loaded 64000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.762+0000] {sql.py:512} INFO - Loaded 65000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.800+0000] {sql.py:512} INFO - Loaded 66000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.837+0000] {sql.py:512} INFO - Loaded 67000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.880+0000] {sql.py:512} INFO - Loaded 68000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.916+0000] {sql.py:512} INFO - Loaded 69000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:17.969+0000] {sql.py:512} INFO - Loaded 70000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.015+0000] {sql.py:512} INFO - Loaded 71000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.051+0000] {sql.py:512} INFO - Loaded 72000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.088+0000] {sql.py:512} INFO - Loaded 73000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.146+0000] {sql.py:512} INFO - Loaded 74000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.201+0000] {sql.py:512} INFO - Loaded 75000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.241+0000] {sql.py:512} INFO - Loaded 76000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.278+0000] {sql.py:512} INFO - Loaded 77000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.312+0000] {sql.py:512} INFO - Loaded 78000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.364+0000] {sql.py:512} INFO - Loaded 79000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.427+0000] {sql.py:512} INFO - Loaded 80000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.465+0000] {sql.py:512} INFO - Loaded 81000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.500+0000] {sql.py:512} INFO - Loaded 82000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.536+0000] {sql.py:512} INFO - Loaded 83000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.571+0000] {sql.py:512} INFO - Loaded 84000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.605+0000] {sql.py:512} INFO - Loaded 85000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.656+0000] {sql.py:512} INFO - Loaded 86000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.698+0000] {sql.py:512} INFO - Loaded 87000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.740+0000] {sql.py:512} INFO - Loaded 88000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.790+0000] {sql.py:512} INFO - Loaded 89000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.864+0000] {sql.py:512} INFO - Loaded 90000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.910+0000] {sql.py:512} INFO - Loaded 91000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:18.955+0000] {sql.py:512} INFO - Loaded 92000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.006+0000] {sql.py:512} INFO - Loaded 93000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.043+0000] {sql.py:512} INFO - Loaded 94000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.080+0000] {sql.py:512} INFO - Loaded 95000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.115+0000] {sql.py:512} INFO - Loaded 96000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.152+0000] {sql.py:512} INFO - Loaded 97000 rows into stg.raw_cxc_general so far
+[2025-10-14T20:36:19.169+0000] {sql.py:515} INFO - Done loading. Loaded a total of 97452 rows into stg.raw_cxc_general
+[2025-10-14T20:36:19.169+0000] {ingest_siesa_dag.py:77} INFO - Loaded 97452 rows into stg.raw_cxc_general
+[2025-10-14T20:36:19.177+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.182+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_cxp_general (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.190+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.194+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_cxp_general WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.197+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.213+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.225+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_cxp_general
+[2025-10-14T20:36:19.225+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_cxp_general
+[2025-10-14T20:36:19.234+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.238+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_cxc_recibos (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.250+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.256+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_cxc_recibos WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.260+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.273+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.293+0000] {sql.py:515} INFO - Done loading. Loaded a total of 138 rows into stg.raw_cxc_recibos
+[2025-10-14T20:36:19.293+0000] {ingest_siesa_dag.py:77} INFO - Loaded 138 rows into stg.raw_cxc_recibos
+[2025-10-14T20:36:19.301+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.307+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_egresos (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.320+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.325+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_egresos WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.328+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.336+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.367+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_egresos
+[2025-10-14T20:36:19.367+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_egresos
+[2025-10-14T20:36:19.377+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.382+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_criterios (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.394+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.399+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_criterios WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.402+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.412+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.428+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_items_criterios
+[2025-10-14T20:36:19.429+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_items_criterios
+[2025-10-14T20:36:19.437+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.443+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_extensiones (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.452+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.457+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_extensiones WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.463+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.478+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.499+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_items_extensiones
+[2025-10-14T20:36:19.500+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_items_extensiones
+[2025-10-14T20:36:19.506+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.511+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_inventarios_inv_fecha (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.525+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.529+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_inventarios_inv_fecha WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.531+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.541+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.559+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_inventarios_inv_fecha
+[2025-10-14T20:36:19.559+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_inventarios_inv_fecha
+[2025-10-14T20:36:19.569+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.575+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_precio (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.588+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.594+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_precio WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.597+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.608+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.621+0000] {sql.py:515} INFO - Done loading. Loaded a total of 31 rows into stg.raw_items_precio
+[2025-10-14T20:36:19.622+0000] {ingest_siesa_dag.py:77} INFO - Loaded 31 rows into stg.raw_items_precio
+[2025-10-14T20:36:19.635+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.640+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_unidades_negocio (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.650+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.655+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_unidades_negocio WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.658+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.671+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.684+0000] {sql.py:515} INFO - Done loading. Loaded a total of 4 rows into stg.raw_unidades_negocio
+[2025-10-14T20:36:19.685+0000] {ingest_siesa_dag.py:77} INFO - Loaded 4 rows into stg.raw_unidades_negocio
+[2025-10-14T20:36:19.698+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.705+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_unidades_medida (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.718+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.724+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_unidades_medida WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.728+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.741+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.758+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_items_unidades_medida
+[2025-10-14T20:36:19.759+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_items_unidades_medida
+[2025-10-14T20:36:19.771+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.778+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_ventas_servicios (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.792+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.800+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_ventas_servicios WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.803+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.816+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.825+0000] {sql.py:515} INFO - Done loading. Loaded a total of 4 rows into stg.raw_ventas_servicios
+[2025-10-14T20:36:19.825+0000] {ingest_siesa_dag.py:77} INFO - Loaded 4 rows into stg.raw_ventas_servicios
+[2025-10-14T20:36:19.838+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.842+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_tiempo_no_laborado (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.850+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.854+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_tiempo_no_laborado WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.857+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.867+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.880+0000] {sql.py:515} INFO - Done loading. Loaded a total of 138 rows into stg.raw_tiempo_no_laborado
+[2025-10-14T20:36:19.880+0000] {ingest_siesa_dag.py:77} INFO - Loaded 138 rows into stg.raw_tiempo_no_laborado
+[2025-10-14T20:36:19.888+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.894+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_ventas_notas (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.904+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.911+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_ventas_notas WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:19.919+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:19.934+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.974+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_ventas_notas
+[2025-10-14T20:36:19.974+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_ventas_notas
+[2025-10-14T20:36:19.982+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.986+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_ventas_pedidos (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:19.992+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:19.998+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_ventas_pedidos WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.000+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.013+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.029+0000] {sql.py:515} INFO - Done loading. Loaded a total of 8 rows into stg.raw_ventas_pedidos
+[2025-10-14T20:36:20.030+0000] {ingest_siesa_dag.py:77} INFO - Loaded 8 rows into stg.raw_ventas_pedidos
+[2025-10-14T20:36:20.039+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.043+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_ventas_facturas_desde_pedido (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.051+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.056+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_ventas_facturas_desde_pedido WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.058+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.067+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.075+0000] {sql.py:515} INFO - Done loading. Loaded a total of 7 rows into stg.raw_ventas_facturas_desde_pedido
+[2025-10-14T20:36:20.075+0000] {ingest_siesa_dag.py:77} INFO - Loaded 7 rows into stg.raw_ventas_facturas_desde_pedido
+[2025-10-14T20:36:20.082+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.087+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_centros_operaciones (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.100+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.107+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_centros_operaciones WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.112+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.126+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.158+0000] {sql.py:515} INFO - Done loading. Loaded a total of 276 rows into stg.raw_centros_operaciones
+[2025-10-14T20:36:20.158+0000] {ingest_siesa_dag.py:77} INFO - Loaded 276 rows into stg.raw_centros_operaciones
+[2025-10-14T20:36:20.172+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.180+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_centros_costos (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.191+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.197+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_centros_costos WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.199+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.211+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.223+0000] {sql.py:515} INFO - Done loading. Loaded a total of 14 rows into stg.raw_centros_costos
+[2025-10-14T20:36:20.223+0000] {ingest_siesa_dag.py:77} INFO - Loaded 14 rows into stg.raw_centros_costos
+[2025-10-14T20:36:20.233+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.241+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_clientes (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.256+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.263+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_clientes WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.270+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.279+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.295+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_clientes
+[2025-10-14T20:36:20.295+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_clientes
+[2025-10-14T20:36:20.301+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.307+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_conceptos_nomina (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.319+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.326+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_conceptos_nomina WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.329+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.342+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.370+0000] {sql.py:515} INFO - Done loading. Loaded a total of 73 rows into stg.raw_conceptos_nomina
+[2025-10-14T20:36:20.371+0000] {ingest_siesa_dag.py:77} INFO - Loaded 73 rows into stg.raw_conceptos_nomina
+[2025-10-14T20:36:20.388+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.395+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_empleados_nomina (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.407+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.413+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_empleados_nomina WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.418+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.431+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.450+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_empleados_nomina
+[2025-10-14T20:36:20.450+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_empleados_nomina
+[2025-10-14T20:36:20.462+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.467+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_v2 (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.475+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.481+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_v2 WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.483+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.490+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.503+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_items_v2
+[2025-10-14T20:36:20.503+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_items_v2
+[2025-10-14T20:36:20.512+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.517+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_auxiliares (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.531+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.537+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_auxiliares WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.541+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.554+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.637+0000] {sql.py:515} INFO - Done loading. Loaded a total of 903 rows into stg.raw_auxiliares
+[2025-10-14T20:36:20.638+0000] {ingest_siesa_dag.py:77} INFO - Loaded 903 rows into stg.raw_auxiliares
+[2025-10-14T20:36:20.647+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.651+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_reg_novedades_nomina (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.660+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.666+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_reg_novedades_nomina WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.670+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:20.682+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.698+0000] {sql.py:515} INFO - Done loading. Loaded a total of 76 rows into stg.raw_reg_novedades_nomina
+[2025-10-14T20:36:20.698+0000] {ingest_siesa_dag.py:77} INFO - Loaded 76 rows into stg.raw_reg_novedades_nomina
+[2025-10-14T20:36:20.706+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.711+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_factura_directa (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:20.721+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:20.727+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_factura_directa WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:20.801+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:21.211+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:21.404+0000] {sql.py:512} INFO - Loaded 1000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:21.584+0000] {sql.py:512} INFO - Loaded 2000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:21.764+0000] {sql.py:512} INFO - Loaded 3000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:21.949+0000] {sql.py:512} INFO - Loaded 4000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:22.172+0000] {sql.py:512} INFO - Loaded 5000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:22.420+0000] {sql.py:512} INFO - Loaded 6000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:22.610+0000] {sql.py:512} INFO - Loaded 7000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:22.822+0000] {sql.py:512} INFO - Loaded 8000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:23.011+0000] {sql.py:512} INFO - Loaded 9000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:23.215+0000] {sql.py:512} INFO - Loaded 10000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:23.414+0000] {sql.py:512} INFO - Loaded 11000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:23.616+0000] {sql.py:512} INFO - Loaded 12000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:23.832+0000] {sql.py:512} INFO - Loaded 13000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:24.131+0000] {sql.py:512} INFO - Loaded 14000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:24.364+0000] {sql.py:512} INFO - Loaded 15000 rows into stg.raw_factura_directa so far
+[2025-10-14T20:36:24.387+0000] {sql.py:515} INFO - Done loading. Loaded a total of 15100 rows into stg.raw_factura_directa
+[2025-10-14T20:36:24.387+0000] {ingest_siesa_dag.py:77} INFO - Loaded 15100 rows into stg.raw_factura_directa
+[2025-10-14T20:36:24.394+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.398+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_documentos_nomina (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:24.405+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.410+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_documentos_nomina WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:24.415+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:24.428+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.459+0000] {sql.py:515} INFO - Done loading. Loaded a total of 138 rows into stg.raw_documentos_nomina
+[2025-10-14T20:36:24.460+0000] {ingest_siesa_dag.py:77} INFO - Loaded 138 rows into stg.raw_documentos_nomina
+[2025-10-14T20:36:24.474+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.482+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_salarios_nomina (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:24.492+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.499+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_salarios_nomina WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:24.502+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:24.509+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.527+0000] {sql.py:515} INFO - Done loading. Loaded a total of 138 rows into stg.raw_salarios_nomina
+[2025-10-14T20:36:24.528+0000] {ingest_siesa_dag.py:77} INFO - Loaded 138 rows into stg.raw_salarios_nomina
+[2025-10-14T20:36:24.535+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.541+0000] {sql.py:418} INFO - Running statement: CREATE TABLE IF NOT EXISTS stg.raw_items_referencias (run_id text, payload jsonb), parameters: None
+[2025-10-14T20:36:24.551+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.556+0000] {sql.py:418} INFO - Running statement: DELETE FROM stg.raw_items_referencias WHERE run_id = %s, parameters: ('run=20251014T195544Z',)
+[2025-10-14T20:36:24.558+0000] {sql.py:427} INFO - Rows affected: 0
+[2025-10-14T20:36:24.568+0000] {base.py:73} INFO - Using connection ID '***_staging' for task execution.
+[2025-10-14T20:36:24.580+0000] {sql.py:515} INFO - Done loading. Loaded a total of 100 rows into stg.raw_items_referencias
+[2025-10-14T20:36:24.580+0000] {ingest_siesa_dag.py:77} INFO - Loaded 100 rows into stg.raw_items_referencias
+[2025-10-14T20:36:24.633+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-10-14T20:36:24.642+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=ingest_siesa, task_id=load_staging, execution_date=20251014T195543, start_date=20251014T203612, end_date=20251014T203624
+[2025-10-14T20:36:24.681+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-10-14T20:36:24.709+0000] {taskinstance.py:2778} INFO - 1 downstream tasks scheduled from follow-on schedule check

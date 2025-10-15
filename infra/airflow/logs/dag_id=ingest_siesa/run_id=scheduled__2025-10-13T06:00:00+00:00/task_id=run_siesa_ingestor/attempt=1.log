@@ -1,0 +1,52 @@
+[2025-10-13T18:00:01.043+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ingest_siesa.run_siesa_ingestor scheduled__2025-10-13T06:00:00+00:00 [queued]>
+[2025-10-13T18:00:01.052+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ingest_siesa.run_siesa_ingestor scheduled__2025-10-13T06:00:00+00:00 [queued]>
+[2025-10-13T18:00:01.052+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-10-13T18:00:01.067+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): run_siesa_ingestor> on 2025-10-13 06:00:00+00:00
+[2025-10-13T18:00:01.070+0000] {standard_task_runner.py:57} INFO - Started process 766 to run task
+[2025-10-13T18:00:01.072+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'ingest_siesa', 'run_siesa_ingestor', 'scheduled__2025-10-13T06:00:00+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/ingest_siesa_dag.py', '--cfg-path', '/tmp/tmp_boyh3rq']
+[2025-10-13T18:00:01.074+0000] {standard_task_runner.py:85} INFO - Job 23: Subtask run_siesa_ingestor
+[2025-10-13T18:00:01.118+0000] {task_command.py:416} INFO - Running <TaskInstance: ingest_siesa.run_siesa_ingestor scheduled__2025-10-13T06:00:00+00:00 [running]> on host a6ad0c8197c0
+[2025-10-13T18:00:01.182+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='ingest_siesa' AIRFLOW_CTX_TASK_ID='run_siesa_ingestor' AIRFLOW_CTX_EXECUTION_DATE='2025-10-13T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-13T06:00:00+00:00'
+[2025-10-13T18:00:01.820+0000] {logging_mixin.py:154} INFO - [OK] Estandar / companias status=200 in 0.64s
+[2025-10-13T18:00:02.356+0000] {logging_mixin.py:154} INFO - [OK] Estandar / bodegas status=200 in 0.54s
+[2025-10-13T18:00:03.555+0000] {logging_mixin.py:154} INFO - [OK] Estandar / compras_servicios status=200 in 1.20s
+[2025-10-13T18:00:04.034+0000] {logging_mixin.py:154} INFO - [OK] Estandar / lista_precio status=200 in 0.48s
+[2025-10-13T18:00:04.515+0000] {logging_mixin.py:154} INFO - [OK] Estandar / conceptos status=200 in 0.48s
+[2025-10-13T18:00:05.786+0000] {logging_mixin.py:154} INFO - [OK] Estandar / compras_ordenes status=200 in 1.27s
+[2025-10-13T18:00:08.091+0000] {logging_mixin.py:154} INFO - [OK] Estandar / CxC_general status=200 in 2.30s
+[2025-10-13T18:00:09.138+0000] {logging_mixin.py:154} INFO - [OK] Estandar / CxP_general status=200 in 1.05s
+[2025-10-13T18:00:09.566+0000] {logging_mixin.py:154} INFO - [OK] Estandar / CxC_recibos status=200 in 0.43s
+[2025-10-13T18:00:10.116+0000] {logging_mixin.py:154} INFO - [OK] Estandar / egresos status=200 in 0.55s
+[2025-10-13T18:00:10.538+0000] {logging_mixin.py:154} INFO - [OK] Estandar / instalaciones status=200 in 0.42s
+[2025-10-13T18:00:10.910+0000] {logging_mixin.py:154} INFO - [OK] Estandar / items_criterios status=200 in 0.37s
+[2025-10-13T18:00:11.348+0000] {logging_mixin.py:154} INFO - [OK] Estandar / items_extensiones status=200 in 0.44s
+[2025-10-13T18:00:12.899+0000] {logging_mixin.py:154} INFO - [OK] Estandar / terceros status=200 in 1.55s
+[2025-10-13T18:00:13.803+0000] {logging_mixin.py:154} INFO - [OK] Estandar / inventarios_inv_fecha status=200 in 0.90s
+[2025-10-13T18:00:14.121+0000] {logging_mixin.py:154} INFO - [OK] Estandar / items_precio status=200 in 0.32s
+[2025-10-13T18:00:14.408+0000] {logging_mixin.py:154} INFO - [OK] Estandar / lista_precio status=200 in 0.29s
+[2025-10-13T18:00:14.847+0000] {logging_mixin.py:154} INFO - [OK] Estandar / mayores status=200 in 0.44s
+[2025-10-13T18:00:15.275+0000] {logging_mixin.py:154} INFO - [OK] Estandar / motivos status=200 in 0.43s
+[2025-10-13T18:00:15.706+0000] {logging_mixin.py:154} INFO - [OK] Estandar / movtos_contables_general status=200 in 0.43s
+[2025-10-13T18:00:35.497+0000] {logging_mixin.py:154} INFO - [OK] Estandar / proveedores status=200 in 19.79s
+[2025-10-13T18:00:35.911+0000] {logging_mixin.py:154} INFO - [OK] Estandar / servicios status=200 in 0.41s
+[2025-10-13T18:00:55.979+0000] {logging_mixin.py:154} INFO - [OK] Estandar / terceros status=200 in 20.07s
+[2025-10-13T18:00:56.274+0000] {logging_mixin.py:154} INFO - [OK] Estandar / unidades_negocio status=200 in 0.29s
+[2025-10-13T18:00:56.646+0000] {logging_mixin.py:154} INFO - [OK] Estandar / items_unidades_medida status=200 in 0.37s
+[2025-10-13T18:00:56.928+0000] {logging_mixin.py:154} INFO - [OK] Estandar / ventas_servicios status=200 in 0.28s
+[2025-10-13T18:00:57.287+0000] {logging_mixin.py:154} INFO - [OK] Estandar / tiempo_no_laborado status=200 in 0.36s
+[2025-10-13T18:00:58.154+0000] {logging_mixin.py:154} INFO - [OK] Estandar / ventas_notas status=200 in 0.87s
+[2025-10-13T18:00:58.692+0000] {logging_mixin.py:154} INFO - [OK] Estandar / ventas_pedidos status=200 in 0.54s
+[2025-10-13T18:00:59.097+0000] {logging_mixin.py:154} INFO - [OK] Estandar / ventas_facturas_desde_pedido status=200 in 0.40s
+[2025-10-13T18:00:59.392+0000] {logging_mixin.py:154} INFO - [OK] Estandar / centros_operaciones status=200 in 0.29s
+[2025-10-13T18:00:59.680+0000] {logging_mixin.py:154} INFO - [OK] Estandar / centros_costos status=200 in 0.29s
+[2025-10-13T18:01:00.180+0000] {logging_mixin.py:154} INFO - [OK] Estandar / clientes status=200 in 0.50s
+[2025-10-13T18:01:00.467+0000] {logging_mixin.py:154} INFO - [OK] Estandar / conceptos_nomina status=200 in 0.29s
+[2025-10-13T18:01:00.893+0000] {logging_mixin.py:154} INFO - [OK] Estandar / empleados_nomina status=200 in 0.43s
+[2025-10-13T18:01:01.400+0000] {logging_mixin.py:154} INFO - [OK] Estandar / items_v2 status=200 in 0.51s
+[2025-10-13T18:01:01.811+0000] {logging_mixin.py:154} INFO - [OK] Estandar / auxiliares status=200 in 0.41s
+[2025-10-13T18:01:02.357+0000] {logging_mixin.py:154} INFO - [OK] Estandar / reg_novedades_nomina status=200 in 0.54s
+[2025-10-13T18:01:33.319+0000] {local_task_job_runner.py:115} ERROR - Received SIGTERM. Terminating subprocesses
+[2025-10-13T18:01:33.321+0000] {process_utils.py:131} INFO - Sending 15 to group 766. PIDs of all processes in the group: [766]
+[2025-10-13T18:01:33.321+0000] {process_utils.py:86} INFO - Sending the signal 15 to group 766
+[2025-10-13T18:01:33.322+0000] {taskinstance.py:1632} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-10-13T18:01:33.323+0000] {logging_mixin.py:154} WARNING - [FAIL] Estandar / factura_directa -> Task received SIGTERM signal

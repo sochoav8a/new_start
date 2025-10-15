@@ -1,0 +1,26 @@
+[2025-10-13T08:48:28.666+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ingest_siesa.run_siesa_ingestor manual__2025-10-13T08:48:27.731139+00:00 [queued]>
+[2025-10-13T08:48:28.673+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ingest_siesa.run_siesa_ingestor manual__2025-10-13T08:48:27.731139+00:00 [queued]>
+[2025-10-13T08:48:28.673+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-10-13T08:48:28.700+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): run_siesa_ingestor> on 2025-10-13 08:48:27.731139+00:00
+[2025-10-13T08:48:28.709+0000] {standard_task_runner.py:57} INFO - Started process 186 to run task
+[2025-10-13T08:48:28.714+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'ingest_siesa', 'run_siesa_ingestor', 'manual__2025-10-13T08:48:27.731139+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/ingest_siesa_dag.py', '--cfg-path', '/tmp/tmpfymcwelv']
+[2025-10-13T08:48:28.716+0000] {standard_task_runner.py:85} INFO - Job 8: Subtask run_siesa_ingestor
+[2025-10-13T08:48:28.765+0000] {task_command.py:416} INFO - Running <TaskInstance: ingest_siesa.run_siesa_ingestor manual__2025-10-13T08:48:27.731139+00:00 [running]> on host 64784bd6b164
+[2025-10-13T08:48:28.847+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='ingest_siesa' AIRFLOW_CTX_TASK_ID='run_siesa_ingestor' AIRFLOW_CTX_EXECUTION_DATE='2025-10-13T08:48:27.731139+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-13T08:48:27.731139+00:00'
+[2025-10-13T08:48:28.850+0000] {taskinstance.py:1937} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 192, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 209, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/ingest_siesa_dag.py", line 25, in run_siesa
+    result = run_ingestion(
+  File "/opt/airflow/raw_ingestion/ingest_siesa.py", line 164, in run_ingestion
+    output_root.mkdir(parents=True, exist_ok=True)
+  File "/usr/local/lib/python3.8/pathlib.py", line 1288, in mkdir
+    self._accessor.mkdir(self, mode)
+PermissionError: [Errno 13] Permission denied: '/opt/airflow/storage/raw/run=20251013T084828Z'
+[2025-10-13T08:48:28.862+0000] {taskinstance.py:1400} INFO - Marking task as FAILED. dag_id=ingest_siesa, task_id=run_siesa_ingestor, execution_date=20251013T084827, start_date=20251013T084828, end_date=20251013T084828
+[2025-10-13T08:48:28.873+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 8 for task run_siesa_ingestor ([Errno 13] Permission denied: '/opt/airflow/storage/raw/run=20251013T084828Z'; 186)
+[2025-10-13T08:48:28.886+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-10-13T08:48:28.903+0000] {taskinstance.py:2778} INFO - 0 downstream tasks scheduled from follow-on schedule check
